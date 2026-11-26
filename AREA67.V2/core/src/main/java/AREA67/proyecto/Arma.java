@@ -33,6 +33,7 @@ public abstract class Arma {
     public float getCadenciaAtaque() { return cadenciaAtaque; }
     public float getTiempoRestante() { return tiempoRestante; }
     public void setCadenciaAtaque(float cadenciaAtaque) { this.cadenciaAtaque = cadenciaAtaque; }
+    public int getContadorMejoras() {return contadorMejorasArma;}
     public void aplicarMejoraProgresiva() {
         contadorMejorasArma++;
         
@@ -50,4 +51,19 @@ public abstract class Arma {
             System.out.println("¡Arma mejorada al máximo nivel! Daño extra: " + this.dano);
         }
     }
+
+	public void setNivel(int nivelGuardado) {
+		contadorMejorasArma=nivelGuardado;
+		
+	}
+
+	public void setDano(int dano2) {
+		dano=dano2;
+		
+	}
+
+	public void setCooldown(float cooldown) {
+		cadenciaAtaque=cooldown;
+		
+	}
 }

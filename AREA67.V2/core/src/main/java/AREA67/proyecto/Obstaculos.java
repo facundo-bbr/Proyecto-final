@@ -116,4 +116,8 @@ public class Obstaculos {
     public float getY() { return y; }
     public float getAncho() { return textura != null ? textura.getWidth() : 32f; }
     public float getAlto() { return textura != null ? textura.getHeight() : 32f; }
+
+	public int getVida() {
+		return vida;
+	}
 }

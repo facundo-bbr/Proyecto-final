@@ -213,4 +213,8 @@
 	            sheetSoldado.dispose();
 	        }
 	    }
+
+		public void setVelocidadMovimiento(float velocidadMovimiento2) {
+			velocidadMovimiento=velocidadMovimiento2;			
+		}
 	}

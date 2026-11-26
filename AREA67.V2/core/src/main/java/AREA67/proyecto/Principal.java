@@ -210,13 +210,16 @@ public class Principal extends ApplicationAdapter {
 	    	return;
 	    	}
 	    if (!juegoIniciado) {
-	    	int accionMenuP = menuPrincipal.manejarMenu(batch, camera, fuenteMenu, image);
-	    	if (accionMenuP == 1) {
-	    		juegoIniciado = true; 
-	    	} else if (accionMenuP == 2) {
-	    		menuOpciones.activar(camera);
-	    }
-	    	return;
+	        int accionMenuP = menuPrincipal.manejarMenu(batch, camera, fuenteMenu, image);
+	        if (accionMenuP == 1) {
+	        	reiniciarJuego();
+	            juegoIniciado = true;
+	        } else if (accionMenuP == 2) {
+	            menuOpciones.activar(camera);
+	        } else if (accionMenuP == 3) {
+	            cargarPartidaGuardada();
+	        }
+	        return;
 	    }
 	    if (Gdx.input.isKeyJustPressed(Input.Keys.ESCAPE) && juegoIniciado && !jugador.estaMuerto() && !menuMejora.isActivo()) {
 	    		if (menuPausa.isActivo()) {
@@ -239,7 +242,19 @@ public class Principal extends ApplicationAdapter {
 	    		menuPausa.desactivar();
 	    		menuOpciones.activar(camera);
 	    		menuPausa.activar(camera);
-	    }
+	    }else if (accionPausa == 5) {
+	        GestorGuardado.guardarPartida(
+	                jugador,
+	                tiempoJuego,
+	                tiempoUltimoJefe,
+	                temporizadorSpawneo,
+	                temporizadorObstaculo,
+	                temporizadorTilin,
+	                listaEnemigos,
+	                listaJefes,
+	                listaObstaculos,
+	                listaObjetosSuelo
+	        );}
 	    	return;
 	    }
 	
@@ -803,6 +818,49 @@ public class Principal extends ApplicationAdapter {
         listaJefes.add(nuevoJefe);
 
         System.out.println("¡AVISO: Un Jefe ha aparecido en el mapa!");
+    }
+    
+    public void cargarPartidaGuardada() {
+        GestorGuardado.DatosGuardado datos = GestorGuardado.cargarDatos();
+        if (datos == null) return;
+
+        this.tiempoJuego = datos.tiempoJuego;
+        this.tiempoUltimoJefe = datos.tiempoUltimoJefe;
+        this.temporizadorSpawneo = datos.temporizadorSpawneo;
+        this.temporizadorObstaculo = datos.temporizadorObstaculo;
+        this.temporizadorTilin = datos.temporizadorTilin;
+
+        GestorGuardado.aplicarDatos(
+                datos,
+                jugador,
+                listaEnemigos,
+                listaJefes,
+                listaObstaculos,
+                listaObjetosSuelo,
+                framesZombieVerde,
+                framesZombieRojo,
+                framesEsqueleto,
+                framesTilin,
+                framesJefeCaminar,
+                framesJefeAtaque,
+                texturaObstaculo,
+                texturaBotella,
+                texturaBala,
+                texturaGemaAzul,
+                texturaCofre,
+                texturaCuchillo,
+                texturaBolafuego,
+                texturaPincho
+        );
+
+        float mitadViewportW = camera.viewportWidth / 2f;
+        float mitadViewportH = camera.viewportHeight / 2f;
+        camera.position.x = MathUtils.clamp(jugador.getCentroX(), mitadViewportW, 4096f - mitadViewportW);
+        camera.position.y = MathUtils.clamp(jugador.getCentroY(), mitadViewportH, 4096f - mitadViewportH);
+        camera.update();
+
+        menuPausa.desactivar();
+        juegoIniciado = true;
     }
     
 }

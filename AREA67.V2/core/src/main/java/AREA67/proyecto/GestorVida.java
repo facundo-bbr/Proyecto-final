@@ -56,5 +56,13 @@ public class GestorVida {
     public int getVidaMaxima() {
         return saludMax;
     }
+
+	public void setVidaMaxima(int vidaMaxima) {
+		saludMax=vidaMaxima;		
+	}
+
+	public void setVidaActual(int vidaActual) {
+		salud=vidaActual;		
+	}
     
 }

@@ -1,0 +1,193 @@
+{
+"tiempoJuego": 78.19339,
+"temporizadorSpawneo": 0.0280893,
+"temporizadorObstaculo": 20.237074,
+"jugadorX": 3089.6763,
+"jugadorY": 2022.6183,
+"vidaActual": 140,
+"vidaMaxima": 160,
+"nivel": 14,
+"experiencia": 10,
+"velocidadMovimiento": 230,
+"arsenal": [
+	{
+		"tipo": "Fusil",
+		"nivel": 2,
+		"dano": 80,
+		"cooldown": 0.8
+	},
+	{
+		"tipo": "Molotov",
+		"nivel": 1,
+		"dano": 30,
+		"cooldown": 4
+	},
+	{
+		"tipo": "ArmaCuchillo",
+		"nivel": 2,
+		"dano": 115,
+		"cooldown": 1.5
+	}
+],
+"enemigos": [
+	{
+		"tipo": "Esqueleto",
+		"x": 3045.6968,
+		"y": 1829.8003,
+		"vida": 100,
+		"vidaMaxima": 100,
+		"velocidad": 90,
+		"mirandoDerecha": true
+	},
+	{
+		"tipo": "Esqueleto",
+		"x": 3468.0195,
+		"y": 1762.011,
+		"vida": 100,
+		"vidaMaxima": 100,
+		"velocidad": 90
+	},
+	{
+		"tipo": "ZombieVerde",
+		"x": 3213.0483,
+		"y": 1908.6,
+		"vida": 50,
+		"vidaMaxima": 150,
+		"velocidad": 90
+	},
+	{
+		"tipo": "ZombieVerde",
+		"x": 2636.6465,
+		"y": 1704.4016,
+		"vida": 150,
+		"vidaMaxima": 150,
+		"velocidad": 90,
+		"mirandoDerecha": true
+	},
+	{
+		"tipo": "ZombieVerde",
+		"x": 3278.834,
+		"y": 1474.9371,
+		"vida": 150,
+		"vidaMaxima": 150,
+		"velocidad": 90
+	},
+	{
+		"tipo": "ZombieVerde",
+		"x": 3368.9302,
+		"y": 2189.0215,
+		"vida": 150,
+		"vidaMaxima": 150,
+		"velocidad": 90
+	},
+	{
+		"tipo": "ZombieRojo",
+		"x": 3230.2825,
+		"y": 1948.2676,
+		"vida": 200,
+		"vidaMaxima": 200,
+		"velocidad": 90
+	},
+	{
+		"tipo": "ZombieVerde",
+		"x": 4280.7705,
+		"y": 2344.5078,
+		"vida": 150,
+		"vidaMaxima": 150,
+		"velocidad": 90
+	}
+],
+"obstaculos": [
+	{
+		"x": 554.25385,
+		"y": 3735.924,
+		"vida": 250
+	},
+	{
+		"x": 3847.056,
+		"y": 1152.0884,
+		"vida": 250
+	},
+	{
+		"x": 3144.2559,
+		"y": 98.032364,
+		"vida": 250
+	},
+	{
+		"x": 1216.8636,
+		"y": 948.0826,
+		"vida": 250
+	},
+	{
+		"x": 905.9988,
+		"y": 1109.8462,
+		"vida": 250
+	},
+	{
+		"x": 3483.712,
+		"y": 1405.3152,
+		"vida": 250
+	},
+	{
+		"x": 2093.3623,
+		"y": 726.34045,
+		"vida": 185
+	},
+	{
+		"x": 1916.2261,
+		"y": 2471.1155,
+		"vida": 250
+	},
+	{
+		"x": 2350.3267,
+		"y": 2654.4927,
+		"vida": 250
+	},
+	{
+		"x": 2481.1572,
+		"y": 3742.9646,
+		"vida": 250
+	},
+	{
+		"x": 769.8312,
+		"y": 3708.358,
+		"vida": 250
+	},
+	{
+		"x": 3268.0078,
+		"y": 1693.2747,
+		"vida": 10
+	},
+	{
+		"x": 3370.864,
+		"y": 1086.406,
+		"vida": 250
+	},
+	{
+		"x": 2653.9065,
+		"y": 2142.7542,
+		"vida": 250
+	},
+	{
+		"x": 2817.8591,
+		"y": 1163.5139,
+		"vida": 250
+	}
+],
+"objetosSuelo": [
+	{
+		"tipo": "COFRE_TESORO",
+		"x": 1639.7487,
+		"y": 1964.0266,
+		"valor": 1,
+		"variante": "UNICO"
+	},
+	{
+		"tipo": "GEMA_EXPERIENCIA",
+		"x": 3189.3408,
+		"y": 1855.0123,
+		"valor": 25,
+		"variante": "VERDE"
+	}
+]
+}
